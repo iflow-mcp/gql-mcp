@@ -2,7 +2,7 @@
 
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
-import { parse } from "graphql/language";
+import { parse } from "graphql/language/parser.js";
 import { z } from "zod";
 import { introspectEndpoint } from "./helpers/introspection.js";
 
